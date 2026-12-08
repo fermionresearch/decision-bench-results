@@ -1,0 +1,1229 @@
+{
+  "schema_version": "decision-bench-result-v1",
+  "benchmark_name": "DecisionBench",
+  "benchmark_version": "1.0",
+  "dataset_repo": "Hanno-Labs/decision-bench",
+  "dataset_revision": "071b7b2d2e1504c89e1e5a811a3f82e1bfe3aedb",
+  "task_spec_sha256": "d232d47e805b552d767c1c90ac52d68bfc56aea226bf4eb5d82d2d36715404ed",
+  "tags": [],
+  "model": {
+    "name": "fermion/iota-1",
+    "revision": "api-snapshot-2026-12-08",
+    "model_type": "decision-model",
+    "url": "https://docs.fermionresearch.com",
+    "adapter": "fermion-iota-decisions-v1",
+    "probability_source": "native-decisions-probability-distribution",
+    "open_weights": false,
+    "parameter_count": null
+  },
+  "requested_rows": 23900,
+  "successful_rows": 23899,
+  "unsupported_rows": 0,
+  "error_rows": 1,
+  "coverage": 0.9999581589958159,
+  "primary_accuracy": 0.8358995815899581,
+  "supported_accuracy": 0.8359345579312942,
+  "mean_negative_log_likelihood": 0.6860255495259271,
+  "expected_calibration_error": 0.05622688578631489,
+  "mean_latency_seconds": 1.4747306356327379,
+  "views": {
+    "candidate_count:10": {
+      "rows": 197,
+      "accuracy": 0.7766497461928934,
+      "mean_negative_log_likelihood": 1.1704155376854701,
+      "expected_calibration_error": 0.1488881820948767,
+      "mean_latency_seconds": 2.5636947847309473
+    },
+    "candidate_count:11": {
+      "rows": 131,
+      "accuracy": 0.7480916030534351,
+      "mean_negative_log_likelihood": 1.5704600639694861,
+      "expected_calibration_error": 0.1963036723669973,
+      "mean_latency_seconds": 2.6122915188174067
+    },
+    "candidate_count:12": {
+      "rows": 95,
+      "accuracy": 0.5789473684210527,
+      "mean_negative_log_likelihood": 2.5260739268873675,
+      "expected_calibration_error": 0.2779420022614117,
+      "mean_latency_seconds": 1.9707343416656122
+    },
+    "candidate_count:128": {
+      "rows": 562,
+      "accuracy": 0.9786476868327402,
+      "mean_negative_log_likelihood": 0.1637703025456436,
+      "expected_calibration_error": 0.01668422707157662,
+      "mean_latency_seconds": 2.228096857842628
+    },
+    "candidate_count:13": {
+      "rows": 55,
+      "accuracy": 0.6545454545454545,
+      "mean_negative_log_likelihood": 3.3227037047634207,
+      "expected_calibration_error": 0.3089879172033891,
+      "mean_latency_seconds": 2.00515870382078
+    },
+    "candidate_count:14": {
+      "rows": 53,
+      "accuracy": 0.5471698113207547,
+      "mean_negative_log_likelihood": 2.706532187825314,
+      "expected_calibration_error": 0.411749786722172,
+      "mean_latency_seconds": 1.8560954331385218
+    },
+    "candidate_count:15": {
+      "rows": 47,
+      "accuracy": 0.44680851063829785,
+      "mean_negative_log_likelihood": 2.5592646107301973,
+      "expected_calibration_error": 0.39273377650641395,
+      "mean_latency_seconds": 2.1633936773163285
+    },
+    "candidate_count:151": {
+      "rows": 1077,
+      "accuracy": 0.9767873723305478,
+      "mean_negative_log_likelihood": 0.10175657658153363,
+      "expected_calibration_error": 0.009921206144754759,
+      "mean_latency_seconds": 0.7463763354230714
+    },
+    "candidate_count:16": {
+      "rows": 637,
+      "accuracy": 0.9654631083202512,
+      "mean_negative_log_likelihood": 0.2955017207430148,
+      "expected_calibration_error": 0.02786008564649535,
+      "mean_latency_seconds": 2.2400552845904325
+    },
+    "candidate_count:17": {
+      "rows": 25,
+      "accuracy": 0.72,
+      "mean_negative_log_likelihood": 1.9943328383448127,
+      "expected_calibration_error": 0.26277938233018067,
+      "mean_latency_seconds": 1.8801148733496666
+    },
+    "candidate_count:18": {
+      "rows": 14,
+      "accuracy": 0.7142857142857143,
+      "mean_negative_log_likelihood": 2.4193571898732635,
+      "expected_calibration_error": 0.27294822942238123,
+      "mean_latency_seconds": 2.358758178473051
+    },
+    "candidate_count:19": {
+      "rows": 15,
+      "accuracy": 0.4666666666666667,
+      "mean_negative_log_likelihood": 3.5269124594638175,
+      "expected_calibration_error": 0.45047054271652565,
+      "mean_latency_seconds": 1.1681136694891998
+    },
+    "candidate_count:192": {
+      "rows": 12,
+      "accuracy": 0.25,
+      "mean_negative_log_likelihood": 7.062085979342206,
+      "expected_calibration_error": 0.5363918235849507,
+      "mean_latency_seconds": 0.8067186805031573
+    },
+    "candidate_count:2": {
+      "rows": 6962,
+      "accuracy": 0.8905486929043378,
+      "mean_negative_log_likelihood": 0.2796849441213535,
+      "expected_calibration_error": 0.018723622234991254,
+      "mean_latency_seconds": 0.991922577051205
+    },
+    "candidate_count:20": {
+      "rows": 22,
+      "accuracy": 0.5454545454545454,
+      "mean_negative_log_likelihood": 3.5177493491006,
+      "expected_calibration_error": 0.42449629904077546,
+      "mean_latency_seconds": 1.864182609715499
+    },
+    "candidate_count:21": {
+      "rows": 16,
+      "accuracy": 0.6875,
+      "mean_negative_log_likelihood": 1.9383524751473202,
+      "expected_calibration_error": 0.29193586294423557,
+      "mean_latency_seconds": 2.4676755885011517
+    },
+    "candidate_count:22": {
+      "rows": 8,
+      "accuracy": 0.625,
+      "mean_negative_log_likelihood": 2.8007867739886723,
+      "expected_calibration_error": 0.44783931215846523,
+      "mean_latency_seconds": 2.880843463644851
+    },
+    "candidate_count:224": {
+      "rows": 11,
+      "accuracy": 0.36363636363636365,
+      "mean_negative_log_likelihood": 11.486508769896165,
+      "expected_calibration_error": 0.6305239600745154,
+      "mean_latency_seconds": 0.7556077992458913
+    },
+    "candidate_count:23": {
+      "rows": 13,
+      "accuracy": 0.5384615384615384,
+      "mean_negative_log_likelihood": 3.726396407018958,
+      "expected_calibration_error": 0.3987491015534223,
+      "mean_latency_seconds": 2.073223093041004
+    },
+    "candidate_count:24": {
+      "rows": 11,
+      "accuracy": 0.6363636363636364,
+      "mean_negative_log_likelihood": 3.622715386098602,
+      "expected_calibration_error": 0.4077295647745912,
+      "mean_latency_seconds": 1.5125849394297057
+    },
+    "candidate_count:25": {
+      "rows": 5,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.18457951027606737,
+      "expected_calibration_error": 0.12355568182531969,
+      "mean_latency_seconds": 1.83233049986884
+    },
+    "candidate_count:255": {
+      "rows": 537,
+      "accuracy": 0.9720670391061452,
+      "mean_negative_log_likelihood": 0.37297559899031935,
+      "expected_calibration_error": 0.024438521662802207,
+      "mean_latency_seconds": 2.354509900219988
+    },
+    "candidate_count:26": {
+      "rows": 10,
+      "accuracy": 0.6,
+      "mean_negative_log_likelihood": 3.93163685970917,
+      "expected_calibration_error": 0.33931100328410896,
+      "mean_latency_seconds": 3.699243654217571
+    },
+    "candidate_count:27": {
+      "rows": 5,
+      "accuracy": 0.8,
+      "mean_negative_log_likelihood": 2.8371009055767504,
+      "expected_calibration_error": 0.25978707218233277,
+      "mean_latency_seconds": 3.049735466623679
+    },
+    "candidate_count:28": {
+      "rows": 6,
+      "accuracy": 0.3333333333333333,
+      "mean_negative_log_likelihood": 5.323953592249458,
+      "expected_calibration_error": 0.5528035604185612,
+      "mean_latency_seconds": 2.8190099028482414
+    },
+    "candidate_count:29": {
+      "rows": 4,
+      "accuracy": 0.75,
+      "mean_negative_log_likelihood": 2.657730173188649,
+      "expected_calibration_error": 0.34380353148359455,
+      "mean_latency_seconds": 3.717353073298
+    },
+    "candidate_count:3": {
+      "rows": 614,
+      "accuracy": 0.8143322475570033,
+      "mean_negative_log_likelihood": 0.8960460219732104,
+      "expected_calibration_error": 0.11315037130673375,
+      "mean_latency_seconds": 1.345414396906302
+    },
+    "candidate_count:30": {
+      "rows": 6,
+      "accuracy": 0.8333333333333334,
+      "mean_negative_log_likelihood": 1.203383329838353,
+      "expected_calibration_error": 0.15608984573365448,
+      "mean_latency_seconds": 4.177275180622625
+    },
+    "candidate_count:31": {
+      "rows": 3,
+      "accuracy": 0.6666666666666666,
+      "mean_negative_log_likelihood": 4.148601631044503,
+      "expected_calibration_error": 0.32781299462199387,
+      "mean_latency_seconds": 3.6413752775794515
+    },
+    "candidate_count:32": {
+      "rows": 593,
+      "accuracy": 0.9865092748735245,
+      "mean_negative_log_likelihood": 0.09300137117808707,
+      "expected_calibration_error": 0.009413843455241466,
+      "mean_latency_seconds": 2.435169262497436
+    },
+    "candidate_count:33": {
+      "rows": 2,
+      "accuracy": 0.5,
+      "mean_negative_log_likelihood": 2.319877250164479,
+      "expected_calibration_error": 0.4792084589314185,
+      "mean_latency_seconds": 3.0820006044814363
+    },
+    "candidate_count:34": {
+      "rows": 3,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.032971401781387945,
+      "expected_calibration_error": 0.03148899895700104,
+      "mean_latency_seconds": 1.085903235943988
+    },
+    "candidate_count:35": {
+      "rows": 2,
+      "accuracy": 0.0,
+      "mean_negative_log_likelihood": 10.006629769659021,
+      "expected_calibration_error": 0.999632999463999,
+      "mean_latency_seconds": 3.4002671046182513
+    },
+    "candidate_count:36": {
+      "rows": 5,
+      "accuracy": 0.6,
+      "mean_negative_log_likelihood": 1.77965940527393,
+      "expected_calibration_error": 0.44269717803162456,
+      "mean_latency_seconds": 1.4707525583915413
+    },
+    "candidate_count:37": {
+      "rows": 4,
+      "accuracy": 0.25,
+      "mean_negative_log_likelihood": 4.436845962542255,
+      "expected_calibration_error": 0.65404766991942,
+      "mean_latency_seconds": 1.2974940419662744
+    },
+    "candidate_count:38": {
+      "rows": 6,
+      "accuracy": 0.3333333333333333,
+      "mean_negative_log_likelihood": 3.77720445887516,
+      "expected_calibration_error": 0.5494459819671622,
+      "mean_latency_seconds": 2.044400840299204
+    },
+    "candidate_count:39": {
+      "rows": 2,
+      "accuracy": 0.0,
+      "mean_negative_log_likelihood": 22.823119875884124,
+      "expected_calibration_error": 0.9941895102214622,
+      "mean_latency_seconds": 1.5421629374613985
+    },
+    "candidate_count:4": {
+      "rows": 4908,
+      "accuracy": 0.6790953545232273,
+      "mean_negative_log_likelihood": 1.4193995706397136,
+      "expected_calibration_error": 0.15754759546885322,
+      "mean_latency_seconds": 1.3230970205801096
+    },
+    "candidate_count:40": {
+      "rows": 5,
+      "accuracy": 0.4,
+      "mean_negative_log_likelihood": 9.310353326482295,
+      "expected_calibration_error": 0.5579635619187581,
+      "mean_latency_seconds": 1.5772560834418983
+    },
+    "candidate_count:41": {
+      "rows": 5,
+      "accuracy": 0.8,
+      "mean_negative_log_likelihood": 7.077788803631878,
+      "expected_calibration_error": 0.31191471779133356,
+      "mean_latency_seconds": 1.2767942999955266
+    },
+    "candidate_count:42": {
+      "rows": 2,
+      "accuracy": 0.5,
+      "mean_negative_log_likelihood": 4.7669401956780275,
+      "expected_calibration_error": 0.6172895,
+      "mean_latency_seconds": 1.9963723125401884
+    },
+    "candidate_count:43": {
+      "rows": 2,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.3294138696312243,
+      "expected_calibration_error": 0.24134574072774256,
+      "mean_latency_seconds": 0.9133459585718811
+    },
+    "candidate_count:44": {
+      "rows": 2,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.20291656117260218,
+      "expected_calibration_error": 0.1671506678746642,
+      "mean_latency_seconds": 1.7226903955452144
+    },
+    "candidate_count:45": {
+      "rows": 6,
+      "accuracy": 0.5,
+      "mean_negative_log_likelihood": 2.36067644791576,
+      "expected_calibration_error": 0.43512856072208916,
+      "mean_latency_seconds": 1.2320433263278876
+    },
+    "candidate_count:46": {
+      "rows": 2,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.03151269093784829,
+      "expected_calibration_error": 0.031015544847572518,
+      "mean_latency_seconds": 1.5121736039873213
+    },
+    "candidate_count:47": {
+      "rows": 3,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.15006023926291154,
+      "expected_calibration_error": 0.12973781462385225,
+      "mean_latency_seconds": 2.0724358606773117
+    },
+    "candidate_count:48": {
+      "rows": 11,
+      "accuracy": 0.2727272727272727,
+      "mean_negative_log_likelihood": 8.889233794070114,
+      "expected_calibration_error": 0.6182979987199487,
+      "mean_latency_seconds": 1.6428145679899238
+    },
+    "candidate_count:49": {
+      "rows": 4,
+      "accuracy": 0.5,
+      "mean_negative_log_likelihood": 1.437869358065407,
+      "expected_calibration_error": 0.2927989220113991,
+      "mean_latency_seconds": 1.684530322731007
+    },
+    "candidate_count:5": {
+      "rows": 726,
+      "accuracy": 0.8691460055096418,
+      "mean_negative_log_likelihood": 0.5407113677802301,
+      "expected_calibration_error": 0.07368477400568797,
+      "mean_latency_seconds": 3.0255841002206267
+    },
+    "candidate_count:50": {
+      "rows": 3,
+      "accuracy": 0.3333333333333333,
+      "mean_negative_log_likelihood": 2.665674848930512,
+      "expected_calibration_error": 0.5104751655454824,
+      "mean_latency_seconds": 1.6289368610208232
+    },
+    "candidate_count:51": {
+      "rows": 3,
+      "accuracy": 0.0,
+      "mean_negative_log_likelihood": 4.2087678731485605,
+      "expected_calibration_error": 0.6654422006776117,
+      "mean_latency_seconds": 2.3283211390177407
+    },
+    "candidate_count:52": {
+      "rows": 2,
+      "accuracy": 0.5,
+      "mean_negative_log_likelihood": 5.745509932789707,
+      "expected_calibration_error": 0.5678047964211856,
+      "mean_latency_seconds": 1.7979059380013496
+    },
+    "candidate_count:53": {
+      "rows": 13,
+      "accuracy": 0.23076923076923078,
+      "mean_negative_log_likelihood": 4.262621620139628,
+      "expected_calibration_error": 0.3336555906876595,
+      "mean_latency_seconds": 1.100139615412515
+    },
+    "candidate_count:54": {
+      "rows": 4,
+      "accuracy": 0.25,
+      "mean_negative_log_likelihood": 6.318194405108594,
+      "expected_calibration_error": 0.6469450492104016,
+      "mean_latency_seconds": 1.819530833454337
+    },
+    "candidate_count:55": {
+      "rows": 6,
+      "accuracy": 0.3333333333333333,
+      "mean_negative_log_likelihood": 6.828396404511326,
+      "expected_calibration_error": 0.5813164271860175,
+      "mean_latency_seconds": 1.9904781458123277
+    },
+    "candidate_count:56": {
+      "rows": 9,
+      "accuracy": 0.4444444444444444,
+      "mean_negative_log_likelihood": 7.629841997056458,
+      "expected_calibration_error": 0.5049640946417231,
+      "mean_latency_seconds": 1.010982064685474
+    },
+    "candidate_count:57": {
+      "rows": 4,
+      "accuracy": 0.5,
+      "mean_negative_log_likelihood": 3.1716840354672553,
+      "expected_calibration_error": 0.6262626076348332,
+      "mean_latency_seconds": 1.8346930417465046
+    },
+    "candidate_count:58": {
+      "rows": 3,
+      "accuracy": 0.0,
+      "mean_negative_log_likelihood": 11.157562099315877,
+      "expected_calibration_error": 0.9784853203986538,
+      "mean_latency_seconds": 1.6150104719369363
+    },
+    "candidate_count:59": {
+      "rows": 3,
+      "accuracy": 0.0,
+      "mean_negative_log_likelihood": 11.007883053978608,
+      "expected_calibration_error": 0.9791647464656738,
+      "mean_latency_seconds": 0.63570029164354
+    },
+    "candidate_count:6": {
+      "rows": 620,
+      "accuracy": 0.8887096774193548,
+      "mean_negative_log_likelihood": 0.4997040625058124,
+      "expected_calibration_error": 0.06816569840672367,
+      "mean_latency_seconds": 3.4804401617579823
+    },
+    "candidate_count:60": {
+      "rows": 9,
+      "accuracy": 0.2222222222222222,
+      "mean_negative_log_likelihood": 5.739650955731674,
+      "expected_calibration_error": 0.4510754915236823,
+      "mean_latency_seconds": 1.6160215047808986
+    },
+    "candidate_count:61": {
+      "rows": 2,
+      "accuracy": 0.0,
+      "mean_negative_log_likelihood": 5.474692193570076,
+      "expected_calibration_error": 0.8198405823997221,
+      "mean_latency_seconds": 1.7521543335169554
+    },
+    "candidate_count:62": {
+      "rows": 1,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.08370113792439204,
+      "expected_calibration_error": 0.08029391970608024,
+      "mean_latency_seconds": 2.957142125116661
+    },
+    "candidate_count:63": {
+      "rows": 6,
+      "accuracy": 0.6666666666666666,
+      "mean_negative_log_likelihood": 1.0069673227814773,
+      "expected_calibration_error": 0.36534672581709293,
+      "mean_latency_seconds": 1.7490767708901938
+    },
+    "candidate_count:64": {
+      "rows": 584,
+      "accuracy": 0.9811643835616438,
+      "mean_negative_log_likelihood": 0.17924390198413023,
+      "expected_calibration_error": 0.015296234920600674,
+      "mean_latency_seconds": 2.0247817897335114
+    },
+    "candidate_count:7": {
+      "rows": 521,
+      "accuracy": 0.8752399232245681,
+      "mean_negative_log_likelihood": 0.5697014402962743,
+      "expected_calibration_error": 0.06389304939756774,
+      "mean_latency_seconds": 3.4301287599753465
+    },
+    "candidate_count:77": {
+      "rows": 1145,
+      "accuracy": 0.9388646288209607,
+      "mean_negative_log_likelihood": 0.20176859089529695,
+      "expected_calibration_error": 0.017035437696265553,
+      "mean_latency_seconds": 0.7061604381807344
+    },
+    "candidate_count:8": {
+      "rows": 1002,
+      "accuracy": 0.9461077844311377,
+      "mean_negative_log_likelihood": 0.3163689198587282,
+      "expected_calibration_error": 0.034297878104323,
+      "mean_latency_seconds": 2.700924792829362
+    },
+    "candidate_count:9": {
+      "rows": 2500,
+      "accuracy": 0.7304,
+      "mean_negative_log_likelihood": 0.8031192459918408,
+      "expected_calibration_error": 0.04409947941889593,
+      "mean_latency_seconds": 0.8117922580445185
+    },
+    "candidate_count:96": {
+      "rows": 13,
+      "accuracy": 0.23076923076923078,
+      "mean_negative_log_likelihood": 9.19301833217541,
+      "expected_calibration_error": 0.5594712028779967,
+      "mean_latency_seconds": 0.7527349327081958
+    },
+    "domain:agent_control": {
+      "rows": 500,
+      "accuracy": 0.712,
+      "mean_negative_log_likelihood": 1.913883260819088,
+      "expected_calibration_error": 0.2348011309294018,
+      "mean_latency_seconds": 1.7537724884948693
+    },
+    "domain:browser_automation": {
+      "rows": 200,
+      "accuracy": 0.65,
+      "mean_negative_log_likelihood": 2.5622840017447293,
+      "expected_calibration_error": 0.2766092278094698,
+      "mean_latency_seconds": 3.296247727688169
+    },
+    "domain:code_search": {
+      "rows": 200,
+      "accuracy": 0.765,
+      "mean_negative_log_likelihood": 2.006139272905757,
+      "expected_calibration_error": 0.2062263694686547,
+      "mean_latency_seconds": 0.8919204410375096
+    },
+    "domain:coding_agents": {
+      "rows": 300,
+      "accuracy": 0.9166666666666666,
+      "mean_negative_log_likelihood": 0.26869937863282584,
+      "expected_calibration_error": 0.05017590463390559,
+      "mean_latency_seconds": 2.1615520648634994
+    },
+    "domain:databases": {
+      "rows": 100,
+      "accuracy": 0.48,
+      "mean_negative_log_likelihood": 6.806889453760548,
+      "expected_calibration_error": 0.49789975501159023,
+      "mean_latency_seconds": 0.5585969424736686
+    },
+    "domain:ecommerce": {
+      "rows": 2222,
+      "accuracy": 0.675967596759676,
+      "mean_negative_log_likelihood": 0.8367929333548904,
+      "expected_calibration_error": 0.04088974982524899,
+      "mean_latency_seconds": 0.6739123768718456
+    },
+    "domain:evidence_reasoning": {
+      "rows": 100,
+      "accuracy": 0.75,
+      "mean_negative_log_likelihood": 1.2335697932991616,
+      "expected_calibration_error": 0.2226841111399699,
+      "mean_latency_seconds": 0.5686911816545762
+    },
+    "domain:finance": {
+      "rows": 500,
+      "accuracy": 0.942,
+      "mean_negative_log_likelihood": 0.21248694815218055,
+      "expected_calibration_error": 0.023552010023051365,
+      "mean_latency_seconds": 0.5832469112365507
+    },
+    "domain:financial": {
+      "rows": 1145,
+      "accuracy": 0.9388646288209607,
+      "mean_negative_log_likelihood": 0.20176859089529695,
+      "expected_calibration_error": 0.017035437696265553,
+      "mean_latency_seconds": 0.7061604381807344
+    },
+    "domain:games": {
+      "rows": 300,
+      "accuracy": 0.5533333333333333,
+      "mean_negative_log_likelihood": 1.8162443800338186,
+      "expected_calibration_error": 0.22000215831123754,
+      "mean_latency_seconds": 0.5298850280822566
+    },
+    "domain:general_assistant": {
+      "rows": 1077,
+      "accuracy": 0.9767873723305478,
+      "mean_negative_log_likelihood": 0.10175657658153363,
+      "expected_calibration_error": 0.009921206144754759,
+      "mean_latency_seconds": 0.7463763354230714
+    },
+    "domain:home_automation": {
+      "rows": 100,
+      "accuracy": 0.9,
+      "mean_negative_log_likelihood": 0.29391446659616205,
+      "expected_calibration_error": 0.06493404220576209,
+      "mean_latency_seconds": 0.49839336711680515
+    },
+    "domain:knowledge_graphs": {
+      "rows": 100,
+      "accuracy": 0.72,
+      "mean_negative_log_likelihood": 2.1682111428747155,
+      "expected_calibration_error": 0.23767487240086999,
+      "mean_latency_seconds": 0.5396874170820228
+    },
+    "domain:legal": {
+      "rows": 2222,
+      "accuracy": 0.8874887488748875,
+      "mean_negative_log_likelihood": 0.2803122877770313,
+      "expected_calibration_error": 0.01425595783367727,
+      "mean_latency_seconds": 0.8130905135176552
+    },
+    "domain:logic": {
+      "rows": 200,
+      "accuracy": 0.845,
+      "mean_negative_log_likelihood": 0.4279398982596089,
+      "expected_calibration_error": 0.04190898534674703,
+      "mean_latency_seconds": 0.49528084125253374
+    },
+    "domain:multi_hop_search": {
+      "rows": 600,
+      "accuracy": 0.7683333333333333,
+      "mean_negative_log_likelihood": 0.5287653516217107,
+      "expected_calibration_error": 0.11051567323091044,
+      "mean_latency_seconds": 5.336607958417929
+    },
+    "domain:online_safety": {
+      "rows": 2222,
+      "accuracy": 0.5981098109810981,
+      "mean_negative_log_likelihood": 2.3519028090292955,
+      "expected_calibration_error": 0.33318659983221655,
+      "mean_latency_seconds": 0.5519904025370744
+    },
+    "domain:privacy": {
+      "rows": 2223,
+      "accuracy": 0.951417004048583,
+      "mean_negative_log_likelihood": 0.20059773697172084,
+      "expected_calibration_error": 0.028912038641842792,
+      "mean_latency_seconds": 4.478556797848185
+    },
+    "domain:public_sector": {
+      "rows": 2222,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.00010271130208265617,
+      "expected_calibration_error": 0.0001023332593159676,
+      "mean_latency_seconds": 3.4270675288851544
+    },
+    "domain:robotics": {
+      "rows": 200,
+      "accuracy": 0.67,
+      "mean_negative_log_likelihood": 1.1150787802723168,
+      "expected_calibration_error": 0.14613924518016627,
+      "mean_latency_seconds": 0.6374721933132969
+    },
+    "domain:search": {
+      "rows": 100,
+      "accuracy": 0.93,
+      "mean_negative_log_likelihood": 0.42760531343203767,
+      "expected_calibration_error": 0.05511955181026121,
+      "mean_latency_seconds": 0.6204805433540606
+    },
+    "domain:social_media": {
+      "rows": 100,
+      "accuracy": 0.81,
+      "mean_negative_log_likelihood": 1.569306329528654,
+      "expected_calibration_error": 0.1835520355985543,
+      "mean_latency_seconds": 0.5803190408344381
+    },
+    "domain:software_agents": {
+      "rows": 2222,
+      "accuracy": 0.9927992799279928,
+      "mean_negative_log_likelihood": 0.026769235225928324,
+      "expected_calibration_error": 0.006784984736928701,
+      "mean_latency_seconds": 1.090966544737834
+    },
+    "domain:software_engineering": {
+      "rows": 100,
+      "accuracy": 0.61,
+      "mean_negative_log_likelihood": 1.3804389577984932,
+      "expected_calibration_error": 0.2494146925562577,
+      "mean_latency_seconds": 0.4968322366615757
+    },
+    "domain:tax_documents": {
+      "rows": 99,
+      "accuracy": 0.3838383838383838,
+      "mean_negative_log_likelihood": 7.605025589477441,
+      "expected_calibration_error": 0.5078914402964094,
+      "mean_latency_seconds": 0.7785385180890296
+    },
+    "domain:technical": {
+      "rows": 2223,
+      "accuracy": 0.7165991902834008,
+      "mean_negative_log_likelihood": 0.8203762559806106,
+      "expected_calibration_error": 0.04637557520053292,
+      "mean_latency_seconds": 0.524819604472018
+    },
+    "domain:web": {
+      "rows": 2222,
+      "accuracy": 0.8726372637263726,
+      "mean_negative_log_likelihood": 0.29161490393830886,
+      "expected_calibration_error": 0.025105694419441556,
+      "mean_latency_seconds": 0.5334898527129239
+    },
+    "domain:web_content": {
+      "rows": 100,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.0016201469690376607,
+      "expected_calibration_error": 0.0016104600000004243,
+      "mean_latency_seconds": 0.4908621279313229
+    },
+    "family:action_selection": {
+      "rows": 700,
+      "accuracy": 0.65,
+      "mean_negative_log_likelihood": 1.335460509068787,
+      "expected_calibration_error": 0.16291990133368497,
+      "mean_latency_seconds": 1.168236284342794
+    },
+    "family:bounded_extraction": {
+      "rows": 2223,
+      "accuracy": 0.951417004048583,
+      "mean_negative_log_likelihood": 0.20059773697172084,
+      "expected_calibration_error": 0.028912038641842792,
+      "mean_latency_seconds": 4.478556797848185
+    },
+    "family:completion_assessment": {
+      "rows": 100,
+      "accuracy": 0.94,
+      "mean_negative_log_likelihood": 0.2277898949496343,
+      "expected_calibration_error": 0.0505257839017186,
+      "mean_latency_seconds": 4.98937980169896
+    },
+    "family:content_classification": {
+      "rows": 100,
+      "accuracy": 0.81,
+      "mean_negative_log_likelihood": 1.569306329528654,
+      "expected_calibration_error": 0.1835520355985543,
+      "mean_latency_seconds": 0.5803190408344381
+    },
+    "family:content_moderation": {
+      "rows": 100,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.0016201469690376607,
+      "expected_calibration_error": 0.0016104600000004243,
+      "mean_latency_seconds": 0.4908621279313229
+    },
+    "family:context_management": {
+      "rows": 200,
+      "accuracy": 0.905,
+      "mean_negative_log_likelihood": 0.2891541204744216,
+      "expected_calibration_error": 0.06378897499999972,
+      "mean_latency_seconds": 0.7476381964457687
+    },
+    "family:document_classification": {
+      "rows": 99,
+      "accuracy": 0.3838383838383838,
+      "mean_negative_log_likelihood": 7.605025589477441,
+      "expected_calibration_error": 0.5078914402964094,
+      "mean_latency_seconds": 0.7785385180890296
+    },
+    "family:document_record_classification": {
+      "rows": 2223,
+      "accuracy": 0.7165991902834008,
+      "mean_negative_log_likelihood": 0.8203762559806106,
+      "expected_calibration_error": 0.04637557520053292,
+      "mean_latency_seconds": 0.524819604472018
+    },
+    "family:document_workflows": {
+      "rows": 2222,
+      "accuracy": 0.8874887488748875,
+      "mean_negative_log_likelihood": 0.2803122877770313,
+      "expected_calibration_error": 0.01425595783367727,
+      "mean_latency_seconds": 0.8130905135176552
+    },
+    "family:entity_alignment": {
+      "rows": 2222,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.00010271130208265617,
+      "expected_calibration_error": 0.0001023332593159676,
+      "mean_latency_seconds": 3.4270675288851544
+    },
+    "family:function_agent_skill_routing": {
+      "rows": 2222,
+      "accuracy": 0.9927992799279928,
+      "mean_negative_log_likelihood": 0.026769235225928324,
+      "expected_calibration_error": 0.006784984736928701,
+      "mean_latency_seconds": 1.090966544737834
+    },
+    "family:guardrails_moderation": {
+      "rows": 2222,
+      "accuracy": 0.5981098109810981,
+      "mean_negative_log_likelihood": 2.3519028090292955,
+      "expected_calibration_error": 0.33318659983221655,
+      "mean_latency_seconds": 0.5519904025370744
+    },
+    "family:navigation": {
+      "rows": 100,
+      "accuracy": 0.72,
+      "mean_negative_log_likelihood": 2.1682111428747155,
+      "expected_calibration_error": 0.23767487240086999,
+      "mean_latency_seconds": 0.5396874170820228
+    },
+    "family:reasoning": {
+      "rows": 1200,
+      "accuracy": 0.8566666666666667,
+      "mean_negative_log_likelihood": 0.3545810296593872,
+      "expected_calibration_error": 0.04069680192285207,
+      "mean_latency_seconds": 2.9268229138249686
+    },
+    "family:record_classification": {
+      "rows": 100,
+      "accuracy": 0.48,
+      "mean_negative_log_likelihood": 6.806889453760548,
+      "expected_calibration_error": 0.49789975501159023,
+      "mean_latency_seconds": 0.5585969424736686
+    },
+    "family:retrieval_ranking": {
+      "rows": 100,
+      "accuracy": 0.64,
+      "mean_negative_log_likelihood": 3.5283648815048805,
+      "expected_calibration_error": 0.3171104789373098,
+      "mean_latency_seconds": 1.2313529404229484
+    },
+    "family:retrieval_verification": {
+      "rows": 2222,
+      "accuracy": 0.8726372637263726,
+      "mean_negative_log_likelihood": 0.29161490393830886,
+      "expected_calibration_error": 0.025105694419441556,
+      "mean_latency_seconds": 0.5334898527129239
+    },
+    "family:review_scoring": {
+      "rows": 100,
+      "accuracy": 0.61,
+      "mean_negative_log_likelihood": 1.3804389577984932,
+      "expected_calibration_error": 0.2494146925562577,
+      "mean_latency_seconds": 0.4968322366615757
+    },
+    "family:risk_scoring": {
+      "rows": 100,
+      "accuracy": 0.64,
+      "mean_negative_log_likelihood": 1.880421033011512,
+      "expected_calibration_error": 0.24005791484818717,
+      "mean_latency_seconds": 2.179425766214263
+    },
+    "family:routing": {
+      "rows": 300,
+      "accuracy": 0.7766666666666666,
+      "mean_negative_log_likelihood": 1.748404240450817,
+      "expected_calibration_error": 0.19552764927972352,
+      "mean_latency_seconds": 2.009299339889549
+    },
+    "family:routing_triage": {
+      "rows": 2222,
+      "accuracy": 0.9572457245724573,
+      "mean_negative_log_likelihood": 0.1532929205911011,
+      "expected_calibration_error": 0.009613835770803337,
+      "mean_latency_seconds": 0.7256530220376187
+    },
+    "family:rubric_scoring_prioritization": {
+      "rows": 2222,
+      "accuracy": 0.675967596759676,
+      "mean_negative_log_likelihood": 0.8367929333548904,
+      "expected_calibration_error": 0.04088974982524899,
+      "mean_latency_seconds": 0.6739123768718456
+    },
+    "family:safety_gating": {
+      "rows": 100,
+      "accuracy": 0.98,
+      "mean_negative_log_likelihood": 0.18775493575194283,
+      "expected_calibration_error": 0.0250915300000007,
+      "mean_latency_seconds": 0.6038262162334286
+    },
+    "family:semantic_filtering": {
+      "rows": 100,
+      "accuracy": 0.89,
+      "mean_negative_log_likelihood": 0.48391366430663363,
+      "expected_calibration_error": 0.09969990000000002,
+      "mean_latency_seconds": 0.5524879416520707
+    },
+    "family:target_selection": {
+      "rows": 100,
+      "accuracy": 0.48,
+      "mean_negative_log_likelihood": 4.291169431751778,
+      "expected_calibration_error": 0.4271047771982601,
+      "mean_latency_seconds": 2.0840099591459147
+    },
+    "family:triage": {
+      "rows": 100,
+      "accuracy": 0.9,
+      "mean_negative_log_likelihood": 0.29391446659616205,
+      "expected_calibration_error": 0.06493404220576209,
+      "mean_latency_seconds": 0.49839336711680515
+    },
+    "family:verification": {
+      "rows": 200,
+      "accuracy": 0.645,
+      "mean_negative_log_likelihood": 1.9586013603553667,
+      "expected_calibration_error": 0.30777867776961204,
+      "mean_latency_seconds": 0.573442082683323
+    },
+    "overall": {
+      "rows": 23899,
+      "accuracy": 0.8359345579312942,
+      "mean_negative_log_likelihood": 0.6860255495259271,
+      "expected_calibration_error": 0.05622688578631489,
+      "mean_latency_seconds": 1.4747306356327379
+    },
+    "primitive:binary_classification": {
+      "rows": 6388,
+      "accuracy": 0.8808703819661866,
+      "mean_negative_log_likelihood": 0.30440451107770544,
+      "expected_calibration_error": 0.020374504226674785,
+      "mean_latency_seconds": 0.8750321040921083
+    },
+    "primitive:candidate_selection": {
+      "rows": 15813,
+      "accuracy": 0.8563839878580914,
+      "mean_negative_log_likelihood": 0.5804028210384463,
+      "expected_calibration_error": 0.03282106937593498,
+      "mean_latency_seconds": 1.8036739474979877
+    },
+    "primitive:ordinal_scoring": {
+      "rows": 1698,
+      "accuracy": 0.47644287396937574,
+      "mean_negative_log_likelihood": 3.1053467504562997,
+      "expected_calibration_error": 0.42399272640150554,
+      "mean_latency_seconds": 0.6674830672913642
+    },
+    "task:agent-call-retention": {
+      "rows": 100,
+      "accuracy": 0.83,
+      "mean_negative_log_likelihood": 0.5086260278571565,
+      "expected_calibration_error": 0.1296425799999999,
+      "mean_latency_seconds": 0.7025615033181384
+    },
+    "task:agent-readiness-assessment": {
+      "rows": 100,
+      "accuracy": 0.94,
+      "mean_negative_log_likelihood": 0.2277898949496343,
+      "expected_calibration_error": 0.0505257839017186,
+      "mean_latency_seconds": 4.98937980169896
+    },
+    "task:agent-result-retention": {
+      "rows": 100,
+      "accuracy": 0.98,
+      "mean_negative_log_likelihood": 0.06968221309168669,
+      "expected_calibration_error": 0.04317384999999987,
+      "mean_latency_seconds": 0.792714889573399
+    },
+    "task:agent-skill-ranking": {
+      "rows": 100,
+      "accuracy": 0.69,
+      "mean_negative_log_likelihood": 3.089405167296424,
+      "expected_calibration_error": 0.29654580272464287,
+      "mean_latency_seconds": 4.5548022200306875
+    },
+    "task:bounded_value": {
+      "rows": 2223,
+      "accuracy": 0.951417004048583,
+      "mean_negative_log_likelihood": 0.20059773697172084,
+      "expected_calibration_error": 0.028912038641842792,
+      "mean_latency_seconds": 4.478556797848185
+    },
+    "task:browser-action-selection": {
+      "rows": 100,
+      "accuracy": 0.82,
+      "mean_negative_log_likelihood": 0.833398571737681,
+      "expected_calibration_error": 0.14196285729701824,
+      "mean_latency_seconds": 4.508485496230423
+    },
+    "task:browser-target-selection": {
+      "rows": 100,
+      "accuracy": 0.48,
+      "mean_negative_log_likelihood": 4.291169431751778,
+      "expected_calibration_error": 0.4271047771982601,
+      "mean_latency_seconds": 2.0840099591459147
+    },
+    "task:canonical_entity": {
+      "rows": 2222,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.00010271130208265617,
+      "expected_calibration_error": 0.0001023332593159676,
+      "mean_latency_seconds": 3.4270675288851544
+    },
+    "task:claim-evidence-verification": {
+      "rows": 100,
+      "accuracy": 0.75,
+      "mean_negative_log_likelihood": 1.2335697932991616,
+      "expected_calibration_error": 0.2226841111399699,
+      "mean_latency_seconds": 0.5686911816545762
+    },
+    "task:code-change-risk": {
+      "rows": 100,
+      "accuracy": 0.61,
+      "mean_negative_log_likelihood": 1.3804389577984932,
+      "expected_calibration_error": 0.2494146925562577,
+      "mean_latency_seconds": 0.4968322366615757
+    },
+    "task:codebase-result-ranking": {
+      "rows": 100,
+      "accuracy": 0.64,
+      "mean_negative_log_likelihood": 3.5283648815048805,
+      "expected_calibration_error": 0.3171104789373098,
+      "mean_latency_seconds": 1.2313529404229484
+    },
+    "task:contains_threat": {
+      "rows": 1124,
+      "accuracy": 0.9279359430604982,
+      "mean_negative_log_likelihood": 0.26849226284307337,
+      "expected_calibration_error": 0.04720909697508844,
+      "mean_latency_seconds": 0.5088334339438835
+    },
+    "task:database-row-classification": {
+      "rows": 100,
+      "accuracy": 0.48,
+      "mean_negative_log_likelihood": 6.806889453760548,
+      "expected_calibration_error": 0.49789975501159023,
+      "mean_latency_seconds": 0.5585969424736686
+    },
+    "task:dom-ad-detection": {
+      "rows": 100,
+      "accuracy": 1.0,
+      "mean_negative_log_likelihood": 0.0016201469690376607,
+      "expected_calibration_error": 0.0016104600000004243,
+      "mean_latency_seconds": 0.4908621279313229
+    },
+    "task:drone-tactical-action": {
+      "rows": 100,
+      "accuracy": 0.75,
+      "mean_negative_log_likelihood": 0.6643458741946853,
+      "expected_calibration_error": 0.10926588953575601,
+      "mean_latency_seconds": 0.6865529058221728
+    },
+    "task:finqa-numerical-reasoning": {
+      "rows": 400,
+      "accuracy": 0.995,
+      "mean_negative_log_likelihood": 0.05662511241579109,
+      "expected_calibration_error": 0.04112399284468221,
+      "mean_latency_seconds": 0.5279163832217455
+    },
+    "task:folio-logical-inference": {
+      "rows": 200,
+      "accuracy": 0.845,
+      "mean_negative_log_likelihood": 0.4279398982596089,
+      "expected_calibration_error": 0.04190898534674703,
+      "mean_latency_seconds": 0.49528084125253374
+    },
+    "task:game-goal-selection": {
+      "rows": 100,
+      "accuracy": 0.73,
+      "mean_negative_log_likelihood": 0.9601359777198388,
+      "expected_calibration_error": 0.12438110095588217,
+      "mean_latency_seconds": 0.5114901908533648
+    },
+    "task:graph-edge-selection": {
+      "rows": 100,
+      "accuracy": 0.72,
+      "mean_negative_log_likelihood": 2.1682111428747155,
+      "expected_calibration_error": 0.23767487240086999,
+      "mean_latency_seconds": 0.5396874170820228
+    },
+    "task:home-alert-triage": {
+      "rows": 100,
+      "accuracy": 0.9,
+      "mean_negative_log_likelihood": 0.29391446659616205,
+      "expected_calibration_error": 0.06493404220576209,
+      "mean_latency_seconds": 0.49839336711680515
+    },
+    "task:musique-evidence-sufficiency": {
+      "rows": 400,
+      "accuracy": 0.6625,
+      "mean_negative_log_likelihood": 0.7479124642801992,
+      "expected_calibration_error": 0.1760086025000003,
+      "mean_latency_seconds": 4.403334245653241
+    },
+    "task:musique-multihop-answer": {
+      "rows": 200,
+      "accuracy": 0.98,
+      "mean_negative_log_likelihood": 0.09047112630473383,
+      "expected_calibration_error": 0.038527158486740744,
+      "mean_latency_seconds": 7.203155383947306
+    },
+    "task:patent_section": {
+      "rows": 2223,
+      "accuracy": 0.7165991902834008,
+      "mean_negative_log_likelihood": 0.8203762559806106,
+      "expected_calibration_error": 0.04637557520053292,
+      "mean_latency_seconds": 0.524819604472018
+    },
+    "task:platformer-control-selection": {
+      "rows": 100,
+      "accuracy": 0.48,
+      "mean_negative_log_likelihood": 1.6481900980160824,
+      "expected_calibration_error": 0.23621321254119235,
+      "mean_latency_seconds": 0.49666698375251145
+    },
+    "task:relevance": {
+      "rows": 2222,
+      "accuracy": 0.8726372637263726,
+      "mean_negative_log_likelihood": 0.29161490393830886,
+      "expected_calibration_error": 0.025105694419441556,
+      "mean_latency_seconds": 0.5334898527129239
+    },
+    "task:relevance_score": {
+      "rows": 2222,
+      "accuracy": 0.675967596759676,
+      "mean_negative_log_likelihood": 0.8367929333548904,
+      "expected_calibration_error": 0.04088974982524899,
+      "mean_latency_seconds": 0.6739123768718456
+    },
+    "task:robot-skill-selection": {
+      "rows": 100,
+      "accuracy": 0.59,
+      "mean_negative_log_likelihood": 1.565811686349948,
+      "expected_calibration_error": 0.24585118128577865,
+      "mean_latency_seconds": 0.588391480804421
+    },
+    "task:route": {
+      "rows": 2222,
+      "accuracy": 0.9572457245724573,
+      "mean_negative_log_likelihood": 0.1532929205911011,
+      "expected_calibration_error": 0.009613835770803337,
+      "mean_latency_seconds": 0.7256530220376187
+    },
+    "task:runtime-outcome-verification": {
+      "rows": 100,
+      "accuracy": 0.54,
+      "mean_negative_log_likelihood": 2.683632927411572,
+      "expected_calibration_error": 0.4268388638439169,
+      "mean_latency_seconds": 0.5781929837120697
+    },
+    "task:search-plan-routing": {
+      "rows": 100,
+      "accuracy": 0.93,
+      "mean_negative_log_likelihood": 0.42760531343203767,
+      "expected_calibration_error": 0.05511955181026121,
+      "mean_latency_seconds": 0.6204805433540606
+    },
+    "task:semantic-line-match": {
+      "rows": 100,
+      "accuracy": 0.89,
+      "mean_negative_log_likelihood": 0.48391366430663363,
+      "expected_calibration_error": 0.09969990000000002,
+      "mean_latency_seconds": 0.5524879416520707
+    },
+    "task:social-post-filtering": {
+      "rows": 100,
+      "accuracy": 0.81,
+      "mean_negative_log_likelihood": 1.569306329528654,
+      "expected_calibration_error": 0.1835520355985543,
+      "mean_latency_seconds": 0.5803190408344381
+    },
+    "task:strategy-command-selection": {
+      "rows": 100,
+      "accuracy": 0.45,
+      "mean_negative_log_likelihood": 2.840407064365534,
+      "expected_calibration_error": 0.36094889025568155,
+      "mean_latency_seconds": 0.5814979096408933
+    },
+    "task:tax-document-page-classification": {
+      "rows": 99,
+      "accuracy": 0.3838383838383838,
+      "mean_negative_log_likelihood": 7.605025589477441,
+      "expected_calibration_error": 0.5078914402964094,
+      "mean_latency_seconds": 0.7785385180890296
+    },
+    "task:tool-action-impact": {
+      "rows": 100,
+      "accuracy": 0.64,
+      "mean_negative_log_likelihood": 1.880421033011512,
+      "expected_calibration_error": 0.24005791484818717,
+      "mean_latency_seconds": 2.179425766214263
+    },
+    "task:tool-call-routing": {
+      "rows": 100,
+      "accuracy": 0.71,
+      "mean_negative_log_likelihood": 1.7282022406239894,
+      "expected_calibration_error": 0.25508446143568453,
+      "mean_latency_seconds": 0.8526152562838979
+    },
+    "task:tool-safety-gate": {
+      "rows": 100,
+      "accuracy": 0.98,
+      "mean_negative_log_likelihood": 0.18775493575194283,
+      "expected_calibration_error": 0.0250915300000007,
+      "mean_latency_seconds": 0.6038262162334286
+    },
+    "task:tool_route": {
+      "rows": 2222,
+      "accuracy": 0.9927992799279928,
+      "mean_negative_log_likelihood": 0.026769235225928324,
+      "expected_calibration_error": 0.006784984736928701,
+      "mean_latency_seconds": 1.090966544737834
+    },
+    "task:toxicity_severity": {
+      "rows": 1098,
+      "accuracy": 0.2604735883424408,
+      "mean_negative_log_likelihood": 4.484647302575118,
+      "expected_calibration_error": 0.6260855972925174,
+      "mean_latency_seconds": 0.5961693029913064
+    },
+    "task:trading-action-selection": {
+      "rows": 100,
+      "accuracy": 0.73,
+      "mean_negative_log_likelihood": 0.8359342910977383,
+      "expected_calibration_error": 0.10011749781993422,
+      "mean_latency_seconds": 0.8045690232957713
+    },
+    "task:workflow_decision": {
+      "rows": 2222,
+      "accuracy": 0.8874887488748875,
+      "mean_negative_log_likelihood": 0.2803122877770313,
+      "expected_calibration_error": 0.01425595783367727,
+      "mean_latency_seconds": 0.8130905135176552
+    },
+    "suite:DecisionBench(eng, v1)": {
+      "rows": 22699,
+      "accuracy": 0.8348385391426935,
+      "mean_negative_log_likelihood": 0.7035476176275988,
+      "expected_calibration_error": 0.05733834350033273,
+      "mean_latency_seconds": 1.3979646664785603
+    }
+  },
+  "submitted_at": "2026-12-08T09:57:12.382684Z"
+}

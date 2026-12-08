@@ -1,0 +1,10 @@
+{
+  "adapter": "fermion-iota-decisions-v1",
+  "model_type": "decision-model",
+  "name": "fermion/iota-1",
+  "open_weights": false,
+  "parameter_count": null,
+  "probability_source": "native-decisions-probability-distribution",
+  "revision": "api-snapshot-2026-12-08",
+  "url": "https://docs.fermionresearch.com"
+}
